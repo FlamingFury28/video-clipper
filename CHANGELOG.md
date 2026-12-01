@@ -1,5 +1,11 @@
 # Changes / Novità
 
+## 1.14.19 / helper 1.9.218
+
+Save recognizes HStream DASH sources and Video.js players with extensionless HLS playlists. Returning to the player source makes fallback recording available again. In the full-page editor, Save waits for pending panel settings to be applied. Changing only the quality of a clip preserves audio preferences for subsequent clips.
+
+Salva riconosce le sorgenti DASH di HStream e i player Video.js con playlist HLS senza estensione. Quando torni alla sorgente del player, Salva può di nuovo usare la registrazione di ripiego. In Pagina intera, Salva attende che tu applichi le impostazioni modificate nel pannello. Cambiare solo la qualità di una clip conserva le preferenze audio per le clip successive.
+
 ## 1.13.55 / helper 1.9.193
 
 Save just your selected ranges from more DASH players, including Shaka 5.3.1 through 5.3.5 on compatible media CDNs. Joined and separate clips now work when the site uses nested media folders or shares timing information between tracks. If you already have helper 1.9.193, update only the extension.

@@ -1,12 +1,12 @@
 {
   "name": "Video Clipper",
-  "version": "1.13.55",
-  "extensionVersion": "1.13.55",
-  "helperVersion": "1.9.193",
+  "version": "1.14.19",
+  "extensionVersion": "1.14.19",
+  "helperVersion": "1.9.218",
   "extensionId": "video-clipper@local",
   "interfaceLanguage": "auto",
   "homepage": "https://github.com/FlamingFury28/video-clipper",
-  "release": "https://github.com/FlamingFury28/video-clipper/releases/tag/v1.13.55",
+  "release": "https://github.com/FlamingFury28/video-clipper/releases/tag/v1.14.19",
   "versionScope": "latest-published-extension",
   "pythonBundled": true,
   "ffmpegBundled": false,
@@ -30,12 +30,12 @@
       "download": "https://addons.mozilla.org/firefox/downloads/file/5269506/video_clipper_in_out_mp4-1.13.54.xpi"
     },
     "catalog": {
-      "version": "1.13.55",
+      "version": "1.14.19",
       "status": "approved",
       "publicAvailabilityConfirmed": true,
       "separateChannel": true,
-      "helperVersion": "1.9.193",
-      "download": "https://addons.mozilla.org/firefox/downloads/file/5269517/video_clipper_in_out_mp4-1.13.55.xpi"
+      "helperVersion": "1.9.218",
+      "download": "https://addons.mozilla.org/firefox/downloads/file/5335567/video_clipper_in_out_mp4-1.14.19.xpi"
     }
   },
   "platforms": [
@@ -118,40 +118,40 @@
   ],
   "assets": [
     {
-      "name": "VideoClipper-1.13.55-SHA256SUMS.txt",
+      "name": "VideoClipper-1.14.19-SHA256SUMS.txt",
       "size": 98,
-      "sha256": "6b295fcc2a73b240f1037431e0335beafee23e56a7a655c250bc65b110aeb1e9",
-      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/v1.13.55/VideoClipper-1.13.55-SHA256SUMS.txt"
+      "sha256": "9590431fa23c57d0164915b5b7dfd97ff11d427a1e0e4c5a4d8b41ad7aa711c0",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/v1.14.19/VideoClipper-1.14.19-SHA256SUMS.txt"
     },
     {
-      "name": "VideoClipper-1.13.55-signed.xpi",
-      "size": 399799,
-      "sha256": "147b2c93814545778d80e2deff594260d2fc7c269aef04b8ce1584693ee4a660",
-      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/v1.13.55/VideoClipper-1.13.55-signed.xpi"
+      "name": "VideoClipper-1.14.19-signed.xpi",
+      "size": 382455,
+      "sha256": "279beb3ca7995b7079527d1e95a1dc26be47dcc3a735ea981c12e2e30d232fa1",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/v1.14.19/VideoClipper-1.14.19-signed.xpi"
     },
     {
-      "name": "VideoClipper-Helper-1.9.193-Linux-x86_64.tar.gz",
-      "size": 82763404,
-      "sha256": "b9534dc361fe849d9d201a1d44c3066415f051186a4934daacbcec7e3dc00d89",
-      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.193/VideoClipper-Helper-1.9.193-Linux-x86_64.tar.gz"
+      "name": "VideoClipper-Helper-1.9.218-Linux-x86_64.tar.gz",
+      "size": 82818324,
+      "sha256": "d802e567421bfd6e3906d3ebb2434a4f3f1c1fc8dbe262e34b25eb315e769ea8",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Linux-x86_64.tar.gz"
     },
     {
-      "name": "VideoClipper-Helper-1.9.193-SHA256SUMS.txt",
+      "name": "VideoClipper-Helper-1.9.218-SHA256SUMS.txt",
       "size": 332,
-      "sha256": "283f4fafac8b01eb926ac90767b751cb3b640458f1ad63c4e1ba2c2fcf3eec03",
-      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.193/VideoClipper-Helper-1.9.193-SHA256SUMS.txt"
+      "sha256": "4c2dd72ca6a984a612bd60f0eb390c60260a005e8dc5893cf7faea4cb71dfcba",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-SHA256SUMS.txt"
     },
     {
-      "name": "VideoClipper-Helper-1.9.193-Windows-Setup.exe",
-      "size": 73643008,
-      "sha256": "20451bf266fee4fd477d37e29a9fed6bbba7b47a17478be7e513fdb4fff8928d",
-      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.193/VideoClipper-Helper-1.9.193-Windows-Setup.exe"
+      "name": "VideoClipper-Helper-1.9.218-Windows-Setup.exe",
+      "size": 73708544,
+      "sha256": "f791c403debd64d0caba0460faae193c22fa8744e90f3ea74ea0d63f024736a4",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup.exe"
     },
     {
-      "name": "VideoClipper-Helper-1.9.193-Windows.zip",
-      "size": 73604304,
-      "sha256": "73240ac33cd37cb4eafa8ef8dccbc1cd4c9bf57605661e0dd76d74b53bfce56f",
-      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.193/VideoClipper-Helper-1.9.193-Windows.zip"
+      "name": "VideoClipper-Helper-1.9.218-Windows.zip",
+      "size": 73669803,
+      "sha256": "d1acc346632c7d9399d3b3e6cdc306e8beb199f82fb24329a0e9845ef81aef53",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows.zip"
     }
   ],
   "recommendedFirefoxInstall": "https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/",
@@ -160,7 +160,7 @@
     "it"
   ],
   "windowsSetup": {
-    "helperVersion": "1.9.193",
+    "helperVersion": "1.9.218",
     "perUser": true,
     "administratorRequired": false,
     "pythonInstallationRequired": false,
@@ -173,7 +173,7 @@
       "bytes": 109728040
     },
     "authenticodeSigned": false,
-    "wrapperVersion": "1.9.193.1",
+    "wrapperVersion": "1.9.218.1",
     "helperEngineRebuilt": true,
     "reusedFromRelease": null,
     "updateRequiredFromHelper181": true,
@@ -181,5 +181,5 @@
     "updateRequiredForCollectionAndPageRecovery": true,
     "updateRequiredFromHelper190ForValidContainers": true
   },
-  "helperRelease": "https://github.com/FlamingFury28/video-clipper/releases/tag/helper-v1.9.193"
+  "helperRelease": "https://github.com/FlamingFury28/video-clipper/releases/tag/helper-v1.9.218"
 }
