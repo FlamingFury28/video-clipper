@@ -4,6 +4,8 @@
 
 Save part of a web video as an MP4. Mark the start and end in the player, preview the cut and save it on your computer. You can also join moments from several videos or crop the frame for a vertical clip.
 
+Try a cut before installing. Choose any whole-second interval from a 20-second eclipse animation and download the resulting MP4. [Try the demo](https://flamingfury28.github.io/video-clipper/) · [Prova in italiano](https://flamingfury28.github.io/video-clipper/it/).
+
 **[Install Video Clipper for Firefox](https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=readme)** · [Guida in italiano](INSTALLAZIONE.md)
 
 For Firefox 142 or newer on Windows x64 or Linux x86_64. Exporting an MP4 requires the free desktop helper. The extension and helper run without a Video Clipper account or subscription.

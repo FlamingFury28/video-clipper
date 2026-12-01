@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trim a web video and save an MP4 | Video Clipper</title><meta name="description" content="Choose a start and end on a 20-second eclipse animation, preview your cut and download the MP4. Try Video Clipper before adding it to Firefox.">
+<link rel="canonical" href="https://flamingfury28.github.io/video-clipper/"><link rel="alternate" hreflang="en" href="https://flamingfury28.github.io/video-clipper/"><link rel="alternate" hreflang="it" href="https://flamingfury28.github.io/video-clipper/it/"><link rel="alternate" hreflang="x-default" href="https://flamingfury28.github.io/video-clipper/">
+<meta property="og:type" content="website"><meta property="og:title" content="Trim a web video and save an MP4 | Video Clipper"><meta property="og:description" content="Choose a start and end on a 20-second eclipse animation, preview your cut and download the MP4. Try Video Clipper before adding it to Firefox."><meta property="og:url" content="https://flamingfury28.github.io/video-clipper/"><meta property="og:image" content="https://flamingfury28.github.io/video-clipper/media/eclipse.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./demo.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="./"><img width="34" height="34" alt="" src="./icon.svg">Video Clipper</a><div class="langs" aria-label="Language"><b>EN</b><span> / </span><a href="./it/" hreflang="it" lang="it">Italiano</a></div></nav></header>
+<main class="wrap">
+<section class="intro"><h1>Save a scene as an MP4.</h1>
+<p>Pick a few seconds of this eclipse, preview the cut and download it. You can try it right here before installing anything.</p></section>
+<section class="studio" aria-label="Interactive trimming demo">
+<div class="screen"><div class="screenbar"><strong>Solar eclipse</strong><span>00:20 · MP4</span></div>
+<video id="film" playsinline muted controls preload="metadata" width="768" height="432" poster="./media/eclipse.jpg" src="./media/eclipse.mp4" aria-label="Silent animation of a solar eclipse"></video>
+<div class="caption">Original animation · silent</div></div>
+<div class="editor"><h2>Your cut</h2>
+<div class="times"><label>Start<select id="start"><option value="0">0:00</option><option value="1">0:01</option><option value="2">0:02</option><option value="3">0:03</option><option value="4">0:04</option><option value="5">0:05</option><option value="6">0:06</option><option value="7" selected>0:07</option><option value="8">0:08</option><option value="9">0:09</option><option value="10">0:10</option><option value="11">0:11</option><option value="12">0:12</option><option value="13">0:13</option><option value="14">0:14</option><option value="15">0:15</option><option value="16">0:16</option><option value="17">0:17</option><option value="18">0:18</option><option value="19">0:19</option></select></label><span aria-hidden="true">→</span><label>End<select id="end"><option value="1">0:01</option><option value="2">0:02</option><option value="3">0:03</option><option value="4">0:04</option><option value="5">0:05</option><option value="6">0:06</option><option value="7">0:07</option><option value="8">0:08</option><option value="9">0:09</option><option value="10">0:10</option><option value="11">0:11</option><option value="12">0:12</option><option value="13" selected>0:13</option><option value="14">0:14</option><option value="15">0:15</option><option value="16">0:16</option><option value="17">0:17</option><option value="18">0:18</option><option value="19">0:19</option><option value="20">0:20</option></select></label></div>
+<div class="rail" aria-hidden="true"><div id="selection"></div></div>
+<p class="duration"><span>Clip length</span><strong id="duration">6 s</strong></p>
+<button type="button" class="preview" id="preview" disabled>Preview cut</button>
+<a class="download button" id="download" aria-disabled="true" download>Download this MP4 <span aria-hidden="true">↓</span></a>
+<p class="status" id="status" role="status"></p><noscript><p>Enable JavaScript to make a cut, or download the full sample. <a href="./media/eclipse.mp4" download>MP4</a></p></noscript>
+</div></section>
+<section class="next"><div><h2>Use it on a web video</h2><p>In Firefox, open a supported player and mark IN and OUT. Keep one highlight, join several scenes, or crop the frame for a vertical clip.</p>
+<p class="system">Firefox 142+ on Windows x64 or Linux x86_64. Export requires the free desktop helper offered during setup.</p></div>
+<div class="actions"><a class="install button" href="https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=video-clipper-demo&amp;utm_medium=referral&amp;utm_content=en">Add to Firefox <span aria-hidden="true">↗</span></a><a href="https://github.com/FlamingFury28/video-clipper/blob/main/INSTALL.md">Installation guide</a></div></section>
+</main><footer><div class="wrap foot"><span>Video Clipper</span><a href="https://github.com/FlamingFury28/video-clipper/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/FlamingFury28/video-clipper/issues">Support</a></div></footer></body></html>
