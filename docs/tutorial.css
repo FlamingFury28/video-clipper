@@ -1,0 +1,20 @@
+.guide {max-width: 1000px; padding-block: 36px 48px;}
+.guide h1 {font-size: clamp(2rem,4.2vw,3.3rem); line-height: 1.06; letter-spacing: -.045em; margin: 0; max-width: 24ch;}
+.runtime {color: var(--sub); margin: 12px 0 18px;}
+.guide video {border-radius: 12px; scroll-margin-top: 12px;}
+.guide-actions {display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-block: 18px 24px; border-bottom: 1px solid var(--line);}
+.guide-columns {display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(25px,6vw,80px); margin-top: 26px;}
+.guide h2 {font-size: 1.55rem; line-height: 1.18; letter-spacing: -.025em; margin: 0 0 14px;}
+.chapters {list-style: none; padding: 0; margin: 0;}
+.chapters li + li {margin-top: 24px;}
+.chapters a {font-weight: 650;}
+.chapters time {font: .875rem var(--mono); color: var(--text); margin-right: 5px;}
+.chapters p, .guide aside p {margin: 6px 0 16px;}
+.guide aside {border-left: 1px solid var(--line); padding-left: 22px;}
+@media (max-width: 700px) {
+  .guide {padding-block: 22px 32px;}
+  .guide-columns {grid-template-columns: 1fr;}
+  .guide aside {border-left: none; padding: 18px 0 0; border-top: 1px solid var(--line);}
+}
+
+.requirements {flex-basis: 100%; margin: 0; color: var(--sub); font-size: .94rem;}

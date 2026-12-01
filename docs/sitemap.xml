@@ -1,5 +1,31 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://flamingfury28.github.io/video-clipper/</loc></url>
-<url><loc>https://flamingfury28.github.io/video-clipper/it/</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://flamingfury28.github.io/video-clipper/</loc>
+  </url>
+  <url>
+    <loc>https://flamingfury28.github.io/video-clipper/it/</loc>
+  </url>
+  <url>
+    <loc>https://flamingfury28.github.io/video-clipper/it/come-tagliare-video-firefox/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://flamingfury28.github.io/video-clipper/media/firefox-trim-it.jpg</video:thumbnail_loc>
+      <video:title>Come tagliare un video in Firefox e salvarlo in MP4</video:title>
+      <video:description>Guarda come selezionare due scene in un player web, controllare il taglio, ritagliare il fotogramma in 9:16 e salvare le clip sul computer con Video Clipper per Firefox.</video:description>
+      <video:content_loc>https://flamingfury28.github.io/video-clipper/media/firefox-trim-it.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-12-01T15:56:34+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://flamingfury28.github.io/video-clipper/how-to-trim-video-in-firefox/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://flamingfury28.github.io/video-clipper/media/firefox-trim-en.jpg</video:thumbnail_loc>
+      <video:title>How to trim a video in Firefox and save it as an MP4</video:title>
+      <video:description>See how to select two scenes in a web player, preview a cut, crop a vertical 9:16 frame and save the clips to your computer with Video Clipper for Firefox.</video:description>
+      <video:content_loc>https://flamingfury28.github.io/video-clipper/media/firefox-trim-en.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-12-01T15:56:34+00:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
