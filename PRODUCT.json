@@ -152,6 +152,18 @@
       "size": 73669803,
       "sha256": "d1acc346632c7d9399d3b3e6cdc306e8beb199f82fb24329a0e9845ef81aef53",
       "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows.zip"
+    },
+    {
+      "name": "VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe",
+      "size": 73710080,
+      "sha256": "dbbe962297142108724c9f0c0a5ca4d60b849ae6ad1194b2e7d705be8ff17554",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe"
+    },
+    {
+      "name": "VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe.sha256",
+      "size": 115,
+      "sha256": "177309a40bb1824ec7fa06644614194bba329f44ae969da666513fd281447246",
+      "url": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe.sha256"
     }
   ],
   "recommendedFirefoxInstall": "https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/",
@@ -170,16 +182,18 @@
       "version": "8.1.2",
       "vendor": "https://www.gyan.dev/ffmpeg/builds/",
       "sha256": "db580001caa24ac104c8cb856cd113a87b0a443f7bdf47d8c12b1d740584a2ec",
-      "bytes": 109728040
+      "bytes": 109728040,
+      "url": "https://github.com/GyanD/codexffmpeg/releases/download/8.1.2/ffmpeg-8.1.2-essentials_build.zip"
     },
     "authenticodeSigned": false,
-    "wrapperVersion": "1.9.218.1",
-    "helperEngineRebuilt": true,
+    "wrapperVersion": "1.9.218.2",
+    "helperEngineRebuilt": false,
     "reusedFromRelease": null,
     "updateRequiredFromHelper181": true,
     "updateRequiredForNativeFirefoxTimeline": true,
     "updateRequiredForCollectionAndPageRecovery": true,
-    "updateRequiredFromHelper190ForValidContainers": true
+    "updateRequiredFromHelper190ForValidContainers": true,
+    "installerUrl": "https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe"
   },
   "helperRelease": "https://github.com/FlamingFury28/video-clipper/releases/tag/helper-v1.9.218"
 }

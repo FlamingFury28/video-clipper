@@ -2,17 +2,15 @@
 
 [English](INSTALL.md) · [Installa per Firefox](https://addons.mozilla.org/it/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=install-it)
 
-Aggiungi Video Clipper a Firefox per computer. Al primo avvio, apri il collegamento al programma per il tuo sistema nell’**Installazione guidata**. Questo programma gratuito crea il file MP4 sul tuo computer.
+Per salvare un MP4 servono l’estensione Firefox e il programma gratuito che crea il file sul tuo computer.
 
 ## Windows — percorso consigliato
 
 1. Installa [Video Clipper dal catalogo Mozilla](https://addons.mozilla.org/it/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=install-it). Al primo avvio si apre **Installazione guidata**, raggiungibile anche dalle impostazioni.
-2. In **Installazione guidata**, scarica il programma per Windows x64. Aprilo, lascia Firefox selezionato e premi **Installa**. [Download manuali e impronte SHA-256](README.md#downloads).
+2. [Scarica il programma per Windows x64](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe), aprilo, lascia Firefox selezionato e premi **Installa**. Se mancano gli strumenti video, il programma scarica e verifica FFmpeg automaticamente (circa 105 MB).
 3. Torna alla scheda **Installazione guidata**. Quando Firefox indica che il programma desktop è pronto, apri la [demo dell’eclissi](https://flamingfury28.github.io/video-clipper/it/) e fai clic su Video Clipper nella barra di Firefox. Dentro l’estensione imposta IN a 0:07 e OUT a 0:13, poi salva. Trovi il primo MP4 di sei secondi in `Downloads/Clips`, salvo che tu abbia scelto un’altra cartella.
 
 Il programma prepara una cartella stabile nell’account Windows, sotto Programs/VideoClipper, e registra l’helper per i browser scelti. Non servono privilegi amministrativi, Python o configurazioni manuali del PATH. I file dell’helper precedente vengono conservati; se la registrazione non riesce, viene ripristinato il collegamento precedente.
-
-Se FFmpeg, ffprobe e gli encoder necessari sono già disponibili e funzionanti, vengono riutilizzati. Altrimenti lascia selezionato **Prepara automaticamente gli strumenti video mancanti**: vengono scaricati circa 105 MB da gyan.dev, verificati per dimensione e SHA-256 e preparati accanto all’helper. L’archivio originale e la licenza restano nella cartella installata. Se rifiuti il download, gli strumenti con libx264/AAC devono essere già disponibili.
 
 L’installer non ha una firma Authenticode separata. Scaricalo da questo repository e confronta le [impronte SHA-256](README.md#downloads). Non aggira i controlli di Windows. Se l’installazione fallisce, conserva il codice esatto: un controllo tecnico dell’helper o un pacchetto incompleto richiedono una verifica diversa da un download degli strumenti non riuscito. Usa i dettagli mostrati per scegliere cosa riprovare. Conserva un’eventuale vecchia cartella funzionante finché la nuova è verificata.
 

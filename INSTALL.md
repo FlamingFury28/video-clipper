@@ -2,17 +2,15 @@
 
 [Italiano](INSTALLAZIONE.md) · [Install for Firefox](https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=install-en)
 
-Install Video Clipper in desktop Firefox, then use **Guided setup** to download the matching helper for your computer. The helper is the free program that creates your MP4.
+Saving an MP4 takes two installs: the Firefox extension and the free desktop helper that creates the file on your computer.
 
 ## Windows — recommended
 
 1. Install [Video Clipper from Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=install-en). Its first-run page opens **Guided setup**. You can reopen it from Settings at any time.
-2. In **Guided setup**, download the Windows x64 installer, open it and click **Install**. Leave Firefox selected. [Manual downloads and checksums](README.md#downloads).
+2. [Download the Windows x64 installer](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe), open it, leave Firefox selected and click **Install**. If the video tools are missing, setup downloads and verifies FFmpeg automatically (about 105 MB).
 3. Return to the **Guided setup** tab. When it shows that the desktop helper is ready, open the [eclipse demo](https://flamingfury28.github.io/video-clipper/) and click Video Clipper in the Firefox toolbar. In the extension, set IN to 0:07 and OUT to 0:13, then save. Your first six-second MP4 goes to `Downloads/Clips` unless you selected another folder.
 
 The installer works for the current Windows account, under its local Programs/VideoClipper folder. It needs no administrator access or separate Python installation. It registers the helper automatically and preserves previous helper files. If browser registration fails, the previous connection is restored.
-
-Installed FFmpeg/ffprobe and encoders are reused when healthy. Otherwise, leave **Prepare video tools automatically if missing** checked: the installer downloads about 105 MB directly from gyan.dev, verifies the exact size and SHA-256, then prepares tools beside the helper. No PATH changes or manual extraction. The original vendor download and license remain in the installed folder. If you decline the download, both tools and libx264/AAC must already be available.
 
 The installer is not Authenticode signed. Download it from this repository and compare [SHA-256 checksums](README.md#downloads). It does not bypass Windows security controls. If setup fails, keep its exact error code. A failed helper check or incomplete package is different from a failed tools download; use the displayed details when choosing what to retry. Keep a working old helper folder until the replacement is verified.
 

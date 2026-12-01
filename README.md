@@ -15,20 +15,20 @@ For Firefox 142 or newer on Windows x64 or Linux x86_64. Exporting an MP4 requir
 [Watch the 28-second Firefox tutorial](https://flamingfury28.github.io/video-clipper/how-to-trim-video-in-firefox/) · [Guarda come tagliare un video in Firefox](https://flamingfury28.github.io/video-clipper/it/come-tagliare-video-firefox/).
 
 1. Add the extension to Firefox. **Guided setup** opens the first time.
-2. Use the download button there to get the helper matched to your extension. On Windows, run the installer. On Linux, extract the archive and run `./installa-helper.sh firefox` from the extracted folder. Return to the **Guided setup** tab. It checks the connection automatically. You can use the default output folder, `Downloads/Clips`. [Full setup instructions](INSTALL.md).
+2. On Windows, [download the desktop helper](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe), leave Firefox selected and click **Install**. It checks for FFmpeg and downloads it if needed. On Linux, download the helper from **Guided setup**, extract it and run `./installa-helper.sh firefox`. Return to the Firefox setup tab. It checks the connection automatically. [Full setup instructions](INSTALL.md).
 3. Open a supported video and click Video Clipper. For example, to keep the 15 seconds from 02:10 to 02:25, set IN to 02:10 and OUT to 02:25. Preview the selection, then click **Save**.
 
 [![Marking the start and end of clips in the Video Clipper editor](https://addons.mozilla.org/user-media/previews/full/435/435255.png?modified=1793015258)](https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=editor-preview)
 
 ## Downloads
 
-Use **Guided setup** for the helper that goes with your installed extension. For manual installation, the following files are the companion downloads for Firefox extension **1.14.19**.
+These downloads work with Firefox extension **1.14.19** and **1.14.20**.
 
 | Package | Download |
 | --- | --- |
-| Windows x64 | [Guided installer](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup.exe) · [Portable ZIP](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows.zip) |
+| Windows x64 | [Guided installer (r2)](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe) · [Portable ZIP](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows.zip) |
 | Linux x86_64 | [Helper archive](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Linux-x86_64.tar.gz) · [Linux setup](INSTALL.md#linux-x86_64) |
-| Helper verification | [SHA-256 checksums](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-SHA256SUMS.txt) |
+| Helper verification | [Windows installer SHA-256](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-Windows-Setup-r2.exe.sha256) · [Other package checksums](https://github.com/FlamingFury28/video-clipper/releases/download/helper-v1.9.218/VideoClipper-Helper-1.9.218-SHA256SUMS.txt) |
 | Firefox offline installation | [Mozilla-signed XPI and checksum for 1.14.19](https://github.com/FlamingFury28/video-clipper/releases/tag/v1.14.19) |
 | Chrome and Edge | [Separate unpacked Chromium build and instructions](INSTALL.md#chrome-and-edge) |
 
