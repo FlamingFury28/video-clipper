@@ -8,7 +8,7 @@ Aggiungi Video Clipper a Firefox per computer. Al primo avvio, apri il collegame
 
 1. Installa [Video Clipper dal catalogo Mozilla](https://addons.mozilla.org/it/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=install-it). Al primo avvio si apre **Installazione guidata**, raggiungibile anche dalle impostazioni.
 2. In **Installazione guidata**, scarica il programma per Windows x64. Aprilo, lascia Firefox selezionato e premi **Installa**. [Download manuali e impronte SHA-256](README.md#downloads).
-3. Torna in **Impostazioni → Installazione guidata → Verifica collegamento**, scegli la cartella di destinazione e prova una breve clip.
+3. Torna alla scheda **Installazione guidata**. Quando Firefox indica che il programma desktop è pronto, apri la [demo dell’eclissi](https://flamingfury28.github.io/video-clipper/it/) e fai clic su Video Clipper nella barra di Firefox. Dentro l’estensione imposta IN a 0:07 e OUT a 0:13, poi salva. Trovi il primo MP4 di sei secondi in `Downloads/Clips`, salvo che tu abbia scelto un’altra cartella.
 
 Il programma prepara una cartella stabile nell’account Windows, sotto Programs/VideoClipper, e registra l’helper per i browser scelti. Non servono privilegi amministrativi, Python o configurazioni manuali del PATH. I file dell’helper precedente vengono conservati; se la registrazione non riesce, viene ripristinato il collegamento precedente.
 
@@ -24,7 +24,7 @@ In **Impostazioni → Generali → Lingua**, scegli **Automatico**, **Italiano**
 
 ## Linux x86_64
 
-Scarica l’archivio Linux dall’**Installazione guidata** o dai [download manuali](README.md#downloads). Estrailo interamente in una cartella permanente ed esegui `./installa-helper.sh firefox` come utente del browser, senza sudo. FFmpeg e ffprobe con libx264/AAC devono essere disponibili tramite il sistema. Riapri Firefox ed esegui **Verifica collegamento**.
+Scarica l’archivio Linux dall’**Installazione guidata** o dai [download manuali](README.md#downloads). Estrailo interamente in una cartella permanente ed esegui `./installa-helper.sh firefox` come utente del browser, senza sudo. FFmpeg e ffprobe con libx264/AAC devono essere disponibili tramite il sistema. Torna alla scheda **Installazione guidata** in Firefox. Il collegamento viene verificato automaticamente quando torni sulla scheda.
 
 Se sposti la cartella, registra di nuovo l’helper. Conserva insieme tutti i file estratti. Il collegamento con browser Snap/Flatpak non è verificato.
 
@@ -40,6 +40,6 @@ Per macOS, Android e iOS non è ancora disponibile un pacchetto helper verificat
 
 Seleziona il player giusto, imposta IN/OUT, guarda l’anteprima e salva. In **Clip → Esportazione** puoi scegliere file unito/separati, formato, ritaglio e audio. Le regole per il nome e la lingua sono nelle impostazioni.
 
-**Verifica collegamento** controlla helper, strumenti e cartella. **Diagnostica** verifica player e permessi e salva un rapporto senza valori dei cookie, URL delle sorgenti, titoli o percorsi locali. Se un sito richiede l’accesso, concedi la sessione facoltativa solo nel contesto del browser dove sei autenticato. La ricerca avanzata richiede un consenso separato.
+Se il programma desktop, gli strumenti video o la cartella richiedono attenzione, torna in **Installazione guidata** e leggi l’esito del controllo automatico. **Diagnostica** verifica player e permessi e salva un rapporto senza valori dei cookie, URL delle sorgenti, titoli o percorsi locali. Se un sito richiede l’accesso, concedi la sessione facoltativa solo nel contesto del browser dove sei autenticato. La ricerca avanzata richiede un consenso separato.
 
 Non eliminare la cartella registrata dell’helper prima di aver verificato la sostituzione. Il pacchetto portatile comprende comandi di verifica installazione e ripristino. Svuotare la cronologia elimina i riferimenti, non le clip. Leggi [Privacy](PRIVACY.md) e i limiti di compatibilità nel [README](README.md).

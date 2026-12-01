@@ -8,7 +8,7 @@ Install Video Clipper in desktop Firefox, then use **Guided setup** to download 
 
 1. Install [Video Clipper from Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=install-en). Its first-run page opens **Guided setup**. You can reopen it from Settings at any time.
 2. In **Guided setup**, download the Windows x64 installer, open it and click **Install**. Leave Firefox selected. [Manual downloads and checksums](README.md#downloads).
-3. Return to **Settings → Guided setup → Check connection**. Choose the folder where you want to save clips. Open a video, activate Video Clipper and test a short interval.
+3. Return to the **Guided setup** tab. When it shows that the desktop helper is ready, open the [eclipse demo](https://flamingfury28.github.io/video-clipper/) and click Video Clipper in the Firefox toolbar. In the extension, set IN to 0:07 and OUT to 0:13, then save. Your first six-second MP4 goes to `Downloads/Clips` unless you selected another folder.
 
 The installer works for the current Windows account, under its local Programs/VideoClipper folder. It needs no administrator access or separate Python installation. It registers the helper automatically and preserves previous helper files. If browser registration fails, the previous connection is restored.
 
@@ -24,7 +24,7 @@ In **Settings → General → Language**, choose **Automatic**, **Italiano** or 
 
 ## Linux x86_64
 
-Download the Linux archive from **Guided setup** or the [manual downloads](README.md#downloads). Extract it in full to a permanent folder and run `./installa-helper.sh firefox` as the user running Firefox. Do not use sudo for helper registration. Provide FFmpeg and ffprobe with libx264/AAC through your system's package manager, then reopen Firefox and run **Check connection**.
+Download the Linux archive from **Guided setup** or the [manual downloads](README.md#downloads). Extract it in full to a permanent folder and run `./installa-helper.sh firefox` as the user running Firefox. Do not use sudo for helper registration. Provide FFmpeg and ffprobe with libx264/AAC through your system's package manager, then return to **Guided setup** in Firefox. It checks the connection automatically when you return to the tab.
 
 Moving the helper folder requires registration again. Keep the bundled files together. Snap/Flatpak browser access to the native helper has not been verified.
 
@@ -40,6 +40,6 @@ No verified helper package is currently provided for macOS, Android or iOS.
 
 Choose the intended video, mark IN and OUT, preview, then save. In **Clip → Export**, choose joined/separate output, format, crop and audio. Choose a language and naming rules in Settings.
 
-Use **Check connection** for helper/tools/output-folder problems. **Diagnostics** checks the selected player and optional permissions, and exports a report without cookie values, source URLs, video titles or local paths. For a site that needs authentication, enable optional per-site session access only in the browser context where you are logged in. Advanced source search is a separate permission.
+If the helper, video tools or output folder need attention, return to **Guided setup** and read the connection status. **Diagnostics** checks the selected player and optional permissions, and exports a report without cookie values, source URLs, video titles or local paths. For a site that needs authentication, enable optional per-site session access only in the browser context where you are logged in. Advanced source search is a separate permission.
 
 Do not delete a registered helper folder before a replacement works. For portable installations, the package includes installation-status and rollback commands. Clearing history removes references, not saved clips. Read [Privacy](PRIVACY.md) and the compatibility limits in [README](README.md).

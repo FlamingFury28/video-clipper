@@ -15,7 +15,7 @@ For Firefox 142 or newer on Windows x64 or Linux x86_64. Exporting an MP4 requir
 [Watch the 28-second Firefox tutorial](https://flamingfury28.github.io/video-clipper/how-to-trim-video-in-firefox/) · [Guarda come tagliare un video in Firefox](https://flamingfury28.github.io/video-clipper/it/come-tagliare-video-firefox/).
 
 1. Add the extension to Firefox. **Guided setup** opens the first time.
-2. Use the download button there to get the helper matched to your extension. On Windows, run the installer. On Linux, extract the archive and run `./installa-helper.sh firefox` from the extracted folder. Return to **Check connection** and choose your output folder. [Full setup instructions](INSTALL.md).
+2. Use the download button there to get the helper matched to your extension. On Windows, run the installer. On Linux, extract the archive and run `./installa-helper.sh firefox` from the extracted folder. Return to the **Guided setup** tab. It checks the connection automatically. You can use the default output folder, `Downloads/Clips`. [Full setup instructions](INSTALL.md).
 3. Open a supported video and click Video Clipper. For example, to keep the 15 seconds from 02:10 to 02:25, set IN to 02:10 and OUT to 02:25. Preview the selection, then click **Save**.
 
 [![Marking the start and end of clips in the Video Clipper editor](https://addons.mozilla.org/user-media/previews/full/435/435255.png?modified=1793015258)](https://addons.mozilla.org/firefox/addon/video-clipper-in-out-mp4/?utm_source=github.com&utm_medium=referral&utm_content=editor-preview)
